@@ -1,48 +1,31 @@
 # EiE Operational Standards Database – public dashboard
 
-Global Education Cluster · refreshed every Monday from the Standards Database Excel on Box.
+Global Education Cluster · minimum operational standards agreed by education clusters,
+mapped to the INEE Minimum Standards and the HNRP menu of activities.
 
-```
-Standards Database (Excel on Box) ──(every Monday)──▶ data.json ──▶ index.html (GitHub Pages) ──▶ iframe on educationcluster.net
-```
+**Open the dashboard:** https://global-education-cluster-pin.github.io/standards-database/
+
+## What you can do
+- **Find standards** – search by keyword, or filter by country, activity, dimension,
+  INEE standard or HNRP indicator. Open *Details* to see the source document and how
+  other countries set the same standard.
+- **Country profile** – everything for one country, with **Print / save as PDF**.
+- **Compare countries** – which countries have standards for which activity.
+- **INEE coverage** – which INEE Minimum Standards have examples, and where the gaps are.
+- **Source documents** – the documents the standards come from.
+
+## How it is updated
+The data is refreshed automatically every week from the Global Education Cluster's
+master database. The source file itself is not stored in this repository.
 
 | File | What it is |
 |---|---|
-| `index.html` | The dashboard (Find standards · Country profile · Compare countries · INEE coverage · Source documents). |
+| `index.html` | The dashboard page. |
 | `data.json` | The data the page shows. Rebuilt automatically – do not edit by hand. |
-| `scripts/build_data.py` | Downloads the Excel from Box and writes `data.json`. |
-| `.github/workflows/refresh.yml` | The weekly schedule. |
+| `scripts/build_data.py` | Builds `data.json` from the master database. |
+| `.github/workflows/refresh.yml` | The weekly refresh. |
 
-The Excel file is never stored here. The Box link is kept as an encrypted secret.
-
-## Setup (same steps as the Nexus Mapping Tool)
-
-1. **New repository** › Owner **Global-Education-Cluster-PiN** › name `standards-database` › **Public** › tick *Add README* › **Create repository**.
-2. **Add file › Upload files** › drag in `index.html`, `data.json`, `requirements.txt`, `README.md` › **Commit changes**.
-3. **Add file › Create new file** › name `scripts/build_data.py` › paste the content of `scripts/build_data.py` › **Commit changes**.
-4. **Add file › Create new file** › name `.github/workflows/refresh.yml` › paste the content of `refresh_COPY_FOR_STEP_3.yml` › **Commit changes**.
-5. **Settings › Secrets and variables › Actions › New repository secret** › Name `BOX_URL` › Secret:
-   `https://educationcluster.box.com/shared/static/v7qre6tf9ruwlvldechkw3smtsxzwyle.xlsx` › **Add secret**.
-6. **Settings › Pages** › Source **Deploy from a branch** › Branch **main**, **/ (root)** › **Save**.
-7. **Actions › Weekly refresh from Box › Run workflow**. Green tick = working.
-
-Site address: `https://global-education-cluster-pin.github.io/standards-database/`
-
-## Embed on educationcluster.net (Drupal)
+## Embed on a website
 ```html
 <iframe src="https://global-education-cluster-pin.github.io/standards-database/"
-        title="EiE Operational Standards Database" loading="lazy"
-        style="width:100%;height:1800px;border:0"></iframe>
-```
-Use the **Full HTML** text format (Source mode) so Drupal keeps the iframe.
-
-## Keeping the Excel compatible
-- Keep the sheet names **Standards Database** and **List of Documents** and their header names
-  (Country, Date, Type of document, Activity, Dimension, Standard, INEE Domain, INEE Standard, HNRP…;
-  Country, Date, Document Name, Type of Document, Input?, Link on Box). Columns may be moved.
-- Each standard is linked to its source document by **Country + Type of document**. Keep the type
-  written the same way in both sheets.
-- Use the same spelling for Activity and Dimension values (they become the filters).
-
-## Printing a country profile
-Country profile tab › choose a country › **Print / save as PDF**. Only the profile is printed.
+        title="EiE Operational
