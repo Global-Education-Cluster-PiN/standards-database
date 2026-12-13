@@ -72,6 +72,34 @@ thead th{background:var(--bg);font-size:11px;letter-spacing:.05em;text-transform
 h3{margin:0 0 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
 .grp h4{margin:0 0 8px;font-size:18px;color:var(--navy);border-bottom:2px solid #E3ECF9;padding-bottom:6px}
 .grp h4 small{font-size:13px;font-weight:400;color:var(--muted);margin-left:8px}
+.fpanel{flex:1 1 270px;max-width:300px;min-width:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.fpanel .fh{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:#EEF3FA;border-bottom:1px solid var(--line);font-weight:700;color:var(--navy)}
+.fpanel .fb{padding:14px 16px;display:flex;flex-direction:column;gap:16px}
+.fpanel .ft2{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--blue)}
+.fpanel label{display:flex;flex-direction:column;gap:6px;border-bottom:1px solid #E3E8F0;padding-bottom:14px}
+.fpanel select{min-height:40px;border:1px solid #C9D3E3;border-radius:4px;padding:0 8px;font-size:13px;background:#fff;color:var(--ink)}
+.fopt{display:flex;align-items:center;gap:8px;width:100%;border:0;border-radius:4px;padding:6px 8px;font-size:13px;color:var(--ink);cursor:pointer;text-align:left;background:transparent}
+.fopt:hover{background:#EEF3FA}.fopt[aria-pressed=true]{background:#E3ECF9;font-weight:500}
+.fopt .n{font-size:12px;color:var(--muted)}.fopt .tk{width:12px;color:var(--blue);font-weight:700}
+.code{font-weight:700;font-size:11px;padding:2px 5px;border-radius:3px;color:#fff;min-width:30px;text-align:center;flex:none}
+.bigsearch{display:flex;align-items:center;gap:10px;min-height:50px;background:#fff;border:1px solid #B9CBE6;border-radius:6px;padding:0 16px}
+.bigsearch input{border:0;outline:0;flex:1;min-width:0;font-size:16px;background:transparent}
+.active{background:#E9F1FB;border:1px solid #C6D7EF;border-radius:6px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fchip{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border:1px solid #E6B565;background:#FFF6E5;color:#7A4A00;border-radius:4px;font-weight:500;font-size:12px;cursor:pointer}
+.solid{margin-left:auto;min-height:32px;padding:0 12px;border:0;background:var(--blue);color:#fff;border-radius:4px;font-weight:500;font-size:13px;cursor:pointer}
+.rt td{padding:12px;font-size:13px}.rt tbody tr:hover td{background:#F8FAFD}
+.tg{border:0;border-radius:3px;padding:3px 8px;font-size:12px;cursor:pointer;background:#E3ECF9;color:#003C91;font-weight:500}.tg.g{background:#EEF2F8;color:#3F4A5A;font-weight:400}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}
+.lnk{border:0;background:none;padding:0;text-align:left;cursor:pointer;color:var(--ink)}
+.det{display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 12px;border:1px solid #9FB8DD;background:#fff;color:var(--navy);border-radius:4px;font-weight:500;font-size:13px;cursor:pointer}
+.scrim{position:fixed;inset:0;background:rgba(11,31,68,.35);z-index:40}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:600px;max-width:100%;background:#F8FAFD;z-index:50;overflow-y:auto;box-shadow:-8px 0 24px rgba(11,31,68,.18)}
+.drawer .dh{background:#E9F1FB;border-bottom:1px solid #D3E0F2;padding:18px 22px;display:flex;flex-direction:column;gap:10px}
+.drawer .nav button{width:36px;height:36px;border:1px solid #B9CBE6;background:#fff;border-radius:4px;cursor:pointer;color:var(--navy)}
+.drawer .db{padding:18px 22px;display:flex;flex-direction:column;gap:14px}
+.card2{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.card2 .k{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#3F4A5A}
+.sim{display:flex;flex-direction:column;gap:4px;border:1px solid #E3E8F0;border-radius:4px;background:#F8FAFD;padding:10px 12px;text-align:left;cursor:pointer;font-size:13px;color:var(--ink)}
 footer{margin-top:32px;padding:20px 0 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:13px;color:var(--muted);line-height:1.5}
 .sub{color:var(--muted)}
 @media (max-width:700px){.wrap{padding:0 16px}h1{font-size:28px}.pstats{grid-template-columns:repeat(2,minmax(0,1fr))}.prof{padding:20px}}
@@ -112,7 +140,7 @@ const DOMKEY=[['D1','Foundational standards','Domain 1'],['D2','Access and learn
 const ALLINEE={'Domain 1: Foundational Standards for a Quality Response':['Standard 1: Participation','Standard 2: Resources','Standard 3: Coordination','Standard 4: Assessment','Standard 5: Response Strategies','Standard 6: Monitoring','Standard 7: Evaluation'],'Domain 2: Access and Learning Environment':['Standard 8: Equal and Equitable Access','Standard 9: Protection and Wellbeing','Standard 10: Facilities and Services'],'Domain 3: Teaching and Learning':['Standard 11: Curricula','Standard 12: Teaching and Learning Processes','Standard 13: Assessment of Holistic Learning Outcomes','Standard 14: Training, Professional Development, and Support'],'Domain 4: Teachers and Other Education Personnel':['Standard 15: Recruitment and Selection','Standard 16: Conditions of Work','Standard 17: Support and Supervision'],'Domain 5: Education Policy':['Standard 18: Law and Policy Formulation','Standard 19: Planning and Implementation']};
 const QUICK=[['tls','Temporary classrooms (TLS)','Activity: TLS · Dimension: Physical design / infrastructure',{a:'TLS',dm:'Physical design / infrastructure'}],['wash','WASH facilities','Activity: WASH and Health',{a:'WASH and Health'}],['cp','Child protection','Activity: Child Protection & Safeguarding',{a:'Child Protection & Safeguarding'}],['kits','Learning material kits','Activity: Teaching and Learning Materials',{a:'Teaching and Learning Materials'}],['rec','Recreational kits','HNRP: Number of children who have received recreation materials',{h:'Number of children who have received recreation materials'}],['inc','Teacher incentives','Dimension: Cost / incentives',{dm:'Cost / incentives'}],['cur','Curriculum and learning time','Dimension: Curriculum',{dm:'Curriculum'}],['train','Teacher training','Activity: Teacher Training',{a:'Teacher Training'}]];
 const BLANK={c:'',a:'',dm:'',ist:'',h:'',q:''};
-const S0={view:'find',limit:25,quick:null,cp:'',...BLANK};
+const S0={view:'find',limit:25,quick:null,cp:'',sort:'act',sel:null,...BLANK};
 let S={...S0}, STD=[], DOCS=[];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -127,7 +155,7 @@ const count=(arr,k)=>arr.reduce((m,x)=>{if(x[k])m[x[k]]=(m[x[k]]||0)+1;return m;
 const byCount=k=>{const m=count(STD,k);return Object.keys(m).sort((a,b)=>m[b]-m[a]);};
 const keyHtml=()=>`<div class="key pb"><b>INEE domains:</b>${DOMKEY.map(([d,n,k])=>`<span><i class="sq" style="background:${DOMC[k]}"></i><b>${d}</b> ${n}</span>`).join('')}</div>`;
 const docOf=x=>x.doc!=null?DOCS[x.doc]:null;
-function set(p){S={...S,limit:25,...p};render();}
+function set(p){S={...S,limit:25,sel:null,...p};render();}
 
 function filtered(){const q=S.q.toLowerCase().trim();return STD.filter(x=>(!S.c||x.c===S.c)&&(!S.a||x.a===S.a)&&(!S.dm||x.dm===S.dm)&&(!S.ist||x.ist===S.ist)&&(!S.h||x.h===S.h)&&(!q||[x.s,x.a,x.dm,x.ty,x.ist,x.h,x.c].join(' ').toLowerCase().includes(q)));}
 
@@ -138,23 +166,64 @@ function render(){
   ({find:viewFind,country:viewCountry,map:viewMap,inee:viewInee,docs:viewDocs})[S.view]();
 }
 
+const DOMD={'Domain 1':'#002F73','Domain 2':'#0077A8','Domain 3':'#4C7A0E','Domain 4':'#B35F00','Domain 5':'#C4202B'};
+const dcol=d=>DOMD[(d||'').slice(0,8)]||'#6B7486';
+const code=x=>x&&x.ist?'D'+(x.dom||'').charAt(7)+'·S'+num(x.ist):'–';
+const shortIst=t=>(t||'not coded').replace(/^Standard \d+:\s*/,'');
+const yr=x=>{const m=/(\d{4})/.exec(x.dt||'');return m?+m[1]:0;};
+const SORTS={act:(a,b)=>(a.a||'zz').localeCompare(b.a||'zz')||a.c.localeCompare(b.c),country:(a,b)=>a.c.localeCompare(b.c)||(a.a||'').localeCompare(b.a||''),inee:(a,b)=>num(a.ist)-num(b.ist)||a.c.localeCompare(b.c),recent:(a,b)=>yr(b)-yr(a)||a.c.localeCompare(b.c)};
+function pass(x,skip){const q=S.q.toLowerCase().trim();return (skip==='a'||!S.a||x.a===S.a)&&(skip==='ist'||!S.ist||x.ist===S.ist)&&(skip==='c'||!S.c||x.c===S.c)&&(skip==='dm'||!S.dm||x.dm===S.dm)&&(skip==='h'||!S.h||x.h===S.h)&&(!q||[x.s,x.a,x.dm,x.ty,x.ist,x.h,x.c].join(' ').toLowerCase().includes(q));}
+function results(){return STD.filter(x=>pass(x)).sort(SORTS[S.sort||'act']);}
+function facet(k){const m={};STD.filter(x=>pass(x,k)).forEach(x=>{if(x[k])m[x[k]]=(m[x[k]]||0)+1;});return m;}
+
 function viewFind(){
-  const res=filtered(), focus=document.activeElement&&document.activeElement.id;
-  const sel=(key,label,list,all)=>`<label>${label}<select data-f="${key}"><option value="">${all}</option>${list.map(v=>`<option value="${esc(v)}"${S[key]===v?' selected':''}>${esc(v.length>70?v.slice(0,68)+'…':v)}</option>`).join('')}</select></label>`;
-  const any=S.c||S.a||S.dm||S.ist||S.h||S.q;
-  $('view').innerHTML=`<div class="layout"><aside class="filters noprint" aria-label="Filters">
-    <label>Keyword<input id="q" type="search" value="${esc(S.q)}" placeholder="e.g. latrine, kit, incentive, m2"></label>
-    ${sel('c','Country',uniq('c').sort(),'All countries')}${sel('a','Activity',byCount('a'),'All activities')}${sel('dm','Dimension',byCount('dm'),'All dimensions')}${sel('ist','INEE standard',uniq('ist').sort((a,b)=>num(a)-num(b)),'All INEE standards')}${sel('h','HNRP indicator',byCount('h'),'All HNRP indicators')}
-    ${any?'<button class="btn2" data-reset>Clear all filters</button>':''}
-    <p class="sub" style="margin:0;font-size:12px;line-height:1.5;border-top:1px solid #E3E8F0;padding-top:12px">Standards are shown in the language of the source document (English, French or Spanish). Try keywords in more than one language, e.g. <em>kit</em> and <em>trousse</em>.</p>
-  </aside><section class="results" aria-label="Results">
-    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline"><p style="margin:0;font-size:15px"><strong>${res.length}</strong> standards from <strong>${new Set(res.map(x=>x.c)).size}</strong> countries</p><span class="sub" style="font-size:13px">${res.length>S.limit?`Showing ${S.limit} of ${res.length}`:''}</span></div>
-    ${keyHtml()}
-    ${res.slice(0,S.limit).map(x=>{const d=docOf(x);return `<article class="std"><div class="hd"><b>${esc(x.c)}</b><span class="sub">${esc(x.dt)} · ${esc(x.ty)}</span></div><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="tag">${esc(x.a||'Activity not coded')}</span><span class="tag g">${esc(x.dm||'Dimension not coded')}</span></div><p class="txt">${linkify(x.s)}</p><div class="ft"><span style="display:inline-flex;align-items:center;gap:6px"><i class="sq" style="background:${domColor(x.dom)}"></i>INEE ${esc(x.ist?dshort(x.dom)+x.ist:'not coded')}</span>${x.h?`<span>HNRP: ${esc(x.h)}</span>`:''}${d&&d.u?`<a href="${safeUrl(d.u)}" target="_blank" rel="noopener" style="margin-left:auto;font-weight:500">Source: ${esc(d.n)}</a>`:''}</div></article>`;}).join('')}
-    ${res.length?'':'<div class="box sub" style="text-align:center;font-size:15px;padding:28px">No standards match these filters yet. Try removing a filter, or another keyword.</div>'}
-    ${res.length>S.limit?'<button class="btn2" data-more style="min-height:44px">Show 25 more</button>':''}
-  </section></div>`;
+  const res=results(), focus=document.activeElement&&document.activeElement.id;
+  const sel=(key,label,all)=>{const m=facet(key);const vals=Object.keys(m).sort((x,y)=>key==='c'?x.localeCompare(y):m[y]-m[x]);if(S[key]&&!vals.includes(S[key]))vals.unshift(S[key]);return `<label><span class="ft2">${label}</span><select data-f="${key}"><option value="">${all}</option>${vals.map(v=>`<option value="${esc(v)}"${S[key]===v?' selected':''}>${esc((v.length>58?v.slice(0,56)+'…':v)+' ('+(m[v]||0)+')')}</option>`).join('')}</select></label>`;};
+  const fa=facet('a'), acts=uniq('a').sort((x,y)=>(fa[y]||0)-(fa[x]||0)||x.localeCompare(y));
+  const fi=facet('ist'), ists=uniq('ist').sort((x,y)=>num(x)-num(y)), domOf=t=>(STD.find(x=>x.ist===t)||{}).dom;
+  const L={q:'Keyword',a:'Activity',ist:'INEE',c:'Country',dm:'Dimension',h:'HNRP'};
+  const chips=['q','a','ist','c','dm','h'].filter(k=>S[k]);
+  $('view').innerHTML=`<div class="layout">
+  <aside class="fpanel noprint" aria-label="Filter results"><div class="fh">Filter results<button class="lnk" style="color:var(--blue);font-weight:500;font-size:13px" data-reset>Clear all</button></div><div class="fb">
+    ${sel('c','Country','All countries')}${sel('dm','Dimension','All dimensions')}${sel('h','HNRP indicator','All HNRP indicators')}
+    <div><div class="ft2" style="margin-bottom:6px">Activity</div>${acts.map(a=>`<button class="fopt" aria-pressed="${S.a===a}" data-fv="a|${esc(a)}"><span style="flex:1">${esc(a)}</span><span class="n">${fa[a]||0}</span><span class="tk">${S.a===a?'✓':''}</span></button>`).join('')}</div>
+    <div style="border-top:1px solid #E3E8F0;padding-top:14px"><div class="ft2" style="margin-bottom:6px">INEE Minimum Standard</div>${ists.map(t=>`<button class="fopt" aria-pressed="${S.ist===t}" data-fv="ist|${esc(t)}" title="${esc(t)}"><span class="code" style="background:${dcol(domOf(t))}">D${(domOf(t)||'').charAt(7)}·S${num(t)}</span><span style="flex:1">${esc(shortIst(t))}</span><span class="n">${fi[t]||0}</span><span class="tk">${S.ist===t?'✓':''}</span></button>`).join('')}</div>
+  </div></aside>
+  <section class="results" aria-label="Results">
+    <label class="bigsearch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3F4A5A" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span style="position:absolute;left:-9999px">Search standards</span><input id="q" type="search" value="${esc(S.q)}" placeholder="Search standards, e.g. latrine, kit, incentive, m², trousse…"></label>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap"><div><h2 style="margin:0;font-size:24px;color:var(--navy)">Browse standards</h2><span style="font-size:14px;color:#3F4A5A"><strong>${res.length}</strong> standards · ${new Set(res.map(x=>x.c)).size} countries · ${new Set(res.map(x=>x.a)).size} activities</span></div>
+    <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)">Sort<select data-sort style="min-height:38px;border:1px solid #C9D3E3;border-radius:4px;padding:0 8px;background:#fff">${[['act','Activity, then country'],['country','Country A–Z'],['inee','INEE standard'],['recent','Most recent first']].map(([v,l])=>`<option value="${v}"${(S.sort||'act')===v?' selected':''}>${l}</option>`).join('')}</select></label></div>
+    ${chips.length?`<div class="active"><span style="font-size:13px;font-weight:500;color:var(--navy)">${chips.length} active filter${chips.length>1?'s':''}</span>${chips.map(k=>`<button class="fchip" data-drop="${k}" aria-label="Remove filter">${esc(L[k]+': '+(k==='ist'?shortIst(S[k]):S[k]))} <span aria-hidden="true">×</span></button>`).join('')}<button class="solid" data-reset>Clear all filters</button></div>`:''}
+    <p style="margin:0;font-size:13px;color:#3F4A5A;background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px">Select <strong>Details</strong> to read the full standard, its source document, the INEE and HNRP links, and how other countries set the same standard. Select any tag in a row to start a new browse with that filter.</p>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:6px;overflow-x:auto"><table class="rt" style="min-width:760px"><thead><tr><th scope="col" style="width:52%">Standard</th><th scope="col" style="width:16%">Country · source</th><th scope="col" style="width:20%">INEE standard</th><th scope="col" style="width:12%">Details</th></tr></thead><tbody>
+    ${res.slice(0,S.limit).map(x=>`<tr><td><div style="display:flex;flex-direction:column;gap:6px"><div style="display:flex;flex-wrap:wrap;gap:6px"><button class="tg" data-by="a|${esc(x.a)}" title="Browse all ${esc(x.a)} standards">${esc(x.a||'Activity not coded')}</button><button class="tg g" data-by="dm|${esc(x.dm)}" title="Browse all ${esc(x.dm)} standards">${esc(x.dm||'Dimension not coded')}</button></div><span class="clamp" style="font-size:14px;line-height:1.5">${esc(x.s)}</span></div></td>
+      <td><button class="lnk" style="font-weight:700;color:var(--navy)" data-by="c|${esc(x.c)}">${esc(x.c)}</button><div class="sub" style="font-size:12px;margin-top:4px">${esc(x.dt)} · ${esc(x.ty)}</div></td>
+      <td><button class="lnk" style="display:inline-flex;gap:6px;align-items:flex-start;font-size:12px" data-by="ist|${esc(x.ist)}" title="${esc(x.ist)}"><span class="code" style="background:${dcol(x.dom)}">${code(x)}</span><span>${esc(shortIst(x.ist))}</span></button></td>
+      <td><button class="det" data-open="${x.i}">Details <span aria-hidden="true">→</span></button></td></tr>`).join('')}
+    </tbody></table></div>
+    ${res.length?'':'<div class="box sub" style="text-align:center;padding:28px">No standards match. Remove a filter or try another keyword.</div>'}
+    ${res.length>S.limit?`<button class="btn2" data-more style="min-height:44px">Show 25 more (${res.length-S.limit} left)</button>`:''}
+  </section></div>${drawer(res)}`;
   if(focus==='q'){const i=$('q');i.focus();i.setSelectionRange(i.value.length,i.value.length);}
+}
+
+function drawer(res){
+  if(S.sel==null)return '';
+  const x=STD[S.sel], d=docOf(x), idx=res.findIndex(y=>y.i===x.i);
+  const all=STD.filter(y=>y.a===x.a&&y.dm===x.dm&&y.c!==x.c), seen={}, sim=all.filter(y=>!seen[y.c]&&(seen[y.c]=1));
+  return `<div class="scrim" data-close></div><div class="drawer" role="dialog" aria-label="Standard details"><div class="dh">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="ft2" style="font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--blue)">Standard${idx>-1?' · '+(idx+1)+' of '+res.length:''}</span><div class="nav" style="display:flex;gap:6px"><button data-step="-1" aria-label="Previous standard">‹</button><button data-step="1" aria-label="Next standard">›</button><button data-close aria-label="Close details">✕</button></div></div>
+    <h2 style="margin:0;font-size:22px;line-height:1.25;color:var(--navy)">${esc(x.a||'Activity not coded')} · ${esc(x.dm||'Dimension not coded')}</h2>
+    <span style="font-size:14px;color:#3F4A5A"><strong>${esc(x.c)}</strong> · ${esc(x.dt)} · ${esc(x.ty)}</span></div>
+  <div class="db">
+    <div class="card2"><span class="k" style="color:var(--blue)">The standard</span><p style="margin:0;font-size:15px;line-height:1.6;white-space:pre-line">${linkify(x.s)}</p></div>
+    <div class="card2" style="border-left:4px solid ${dcol(x.dom)}"><span class="k">INEE Minimum Standards</span><span style="font-size:14px"><strong>${code(x)}</strong> · ${esc(x.ist||'Not coded')}</span><span class="sub" style="font-size:13px">${esc(x.dom||'')}</span></div>
+    <div class="card2" style="border-left:4px solid #87BE28"><span class="k">HNRP indicator</span><span style="font-size:14px">${esc(x.h||'No HNRP indicator linked')}</span></div>
+    <div class="card2" style="border-left:4px solid #E67D00"><span class="k">Source document</span>${d&&d.u?`<a href="${safeUrl(d.u)}" target="_blank" rel="noopener" style="font-size:14px;font-weight:500">${esc(d.n)} ↗</a>`:''}<span class="sub" style="font-size:13px">${esc(d?(d.d||'No date')+' · '+d.t:x.ty)}</span></div>
+    <div class="card2"><span class="k" style="color:var(--blue)">Same activity and dimension in other countries (${sim.length} countries)</span>
+      ${sim.slice(0,6).map(y=>{const k=all.filter(z=>z.c===y.c).length;return `<button class="sim" data-open="${y.i}"><strong style="color:var(--navy)">${esc(y.c)} <span style="font-weight:400;color:var(--muted)">· ${esc(y.dt)}${k>1?' · '+k+' standards':''}</span></strong><span class="clamp" style="line-height:1.45">${esc(y.s)}</span></button>`;}).join('')||'<span class="sub" style="font-size:13px">No other country has a standard for this activity and dimension yet.</span>'}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="sub" style="font-size:13px">Browse more:</span>${x.a?`<button class="det" data-by="a|${esc(x.a)}">All ${esc(x.a)}</button>`:''}<button class="det" data-by="c|${esc(x.c)}">All ${esc(x.c)}</button>${x.ist?`<button class="det" data-by="ist|${esc(x.ist)}">All ${code(x)}</button>`:''}</div>
+  </div></div>`;
 }
 
 function viewCountry(){
@@ -205,6 +274,12 @@ function viewDocs(){
 
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;
+  if(b.dataset.open!==undefined){S.sel=+b.dataset.open;render();return;}
+  if('close' in b.dataset){S.sel=null;render();return;}
+  if(b.dataset.step){const res=results(),i=res.findIndex(y=>y.i===S.sel);if(i>-1){const n=res[(i+(+b.dataset.step)+res.length)%res.length];S.sel=n.i;const p=res.indexOf(n)+1;if(p>S.limit)S.limit=Math.ceil(p/25)*25;render();}return;}
+  if(b.dataset.fv){const [k,v]=b.dataset.fv.split(/\|(.*)/s);set({[k]:S[k]===v?'':v,quick:null});return;}
+  if(b.dataset.by){const [k,v]=b.dataset.by.split(/\|(.*)/s);set({...BLANK,[k]:v,quick:null,view:'find'});return;}
+  if(b.dataset.drop){set({[b.dataset.drop]:'',quick:null});return;}
   if(b.dataset.view)set({view:b.dataset.view});
   else if(b.dataset.quick){const qd=QUICK.find(x=>x[0]===b.dataset.quick);set(S.quick===qd[0]?{...BLANK,quick:null}:{...BLANK,...qd[3],quick:qd[0],view:'find'});}
   else if('reset' in b.dataset)set({...BLANK,quick:null});
@@ -214,11 +289,13 @@ document.addEventListener('click',e=>{
   else if(b.dataset.cell){const [c,a]=b.dataset.cell.split('|');set({...BLANK,c,a,view:'find',quick:null});}
   else if(b.dataset.ist)set({...BLANK,ist:b.dataset.ist,view:'find',quick:null});
 });
-document.addEventListener('change',e=>{if(e.target.dataset.f)set({[e.target.dataset.f]:e.target.value,quick:null});});
+document.addEventListener('change',e=>{if(e.target.dataset.f)set({[e.target.dataset.f]:e.target.value,quick:null});else if('sort' in e.target.dataset)set({sort:e.target.value});});
+document.addEventListener('click',e=>{if(e.target.classList&&e.target.classList.contains('scrim')){S.sel=null;render();}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.sel!=null){S.sel=null;render();}});
 document.addEventListener('input',e=>{if(e.target.id==='q')set({q:e.target.value,quick:null});});
 
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
-  STD=j.standards;DOCS=j.docs;
+  STD=j.standards;DOCS=j.docs;STD.forEach((x,i)=>{x.i=i;});
   window.UPDATED=new Date(j.updated+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
   $('meta').textContent='Data last changed: '+window.UPDATED+' · Checked weekly';
   render();
